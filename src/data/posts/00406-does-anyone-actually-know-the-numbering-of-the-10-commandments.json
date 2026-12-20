@@ -5,7 +5,7 @@
   "author": "joshualinog",
   "date": "2026-12-20T10:24:35Z",
   "createdAt": "2026-12-20T10:24:35Z",
-  "updatedAt": "2026-12-20T10:24:35Z",
+  "updatedAt": "2026-12-20T17:37:59Z",
   "description": null,
   "template": "basic-body",
   "category": null,
@@ -23,9 +23,9 @@
   ],
   "state": "open",
   "status": "published",
-  "excerpt": "Write your post here...",
-  "body": "Write your post here...",
-  "content": "Write your post here...",
+  "excerpt": "What is the true numbering of the Ten Commandments",
+  "body": "What is the true numbering of the Ten Commandments",
+  "content": "What is the true numbering of the Ten Commandments",
   "raw_issue": {
     "url": "https://github.com/joshualinog/scribal.bible-CONTENT-CREATION/issues/406",
     "number": 406
